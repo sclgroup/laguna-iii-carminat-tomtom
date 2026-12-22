@@ -1,0 +1,6 @@
+# Csak a dokumentáció kerüljön verziókezelésbe.
+*
+!/.gitignore
+!/README.md
+!/docs/
+!/docs/*.md
