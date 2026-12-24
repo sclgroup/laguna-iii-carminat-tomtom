@@ -32,6 +32,14 @@ A VIF-javítás és az új lemezkép együtt sem akadályozta meg a hibát. A na
 
 **Külön kameramegfigyelés** – A loopback Europe könyvtárában három nulla bájtos `.wh.Safety_Cam_HU_TomTom*` bejegyzés van. A Premium változathoz ilyen jelölést nem találtunk. Ebből a fizikai törlés, az előfizetés állapota és a hanghibával való kapcsolat nem állapítható meg.
 
+## 2026. december 25. – Marika kontrollpróba
+
+Marikával a kipróbált menetben az útmutatás, minden figyelmeztető hang és a célba érkezés felismerése működött. A vezető a gyári magyar bemondásokat nyelvtanilag nehezen érthetőnek találta. Az ismétlések száma és a két próba útvonalának egyezése nincs dokumentálva.
+
+A korábban mentett Special NQi 59 bejegyzése közül a nullától számozott 29. és 30. dekódolásakor nem keletkezett PCM-minta. Marika azonos indexű két bejegyzésében van hangadat. A pozíciók nyelvtani funkciója ismeretlen.
+
+[FELTÉTELEZÉS] A nulla hosszúságú bejegyzés kezelése közrejátszhat az időszakos elnémulásban. Egy külön próbapéldányban csak a két üres bejegyzést váltottuk rövid néma szakaszokra. A többi 57 bejegyzés bájtra egyezik az eredetivel. Mind az 59 bejegyzés dekódolható számítógépen. A módosított csomag autós próbája még hátravan.
+
 ## December 22-i eredeti mérési terv
 
 1. **Mentés.** A TomTom menüjéből válaszd le az SD-kártyát. Frissítés előtt készíts teljes mentést a repón kívül, és ellenőrizd, hogy a loopback és a voices mappa is olvasható.
