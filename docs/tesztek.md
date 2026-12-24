@@ -14,7 +14,25 @@
 
 Az Expiry Unix-időként 2026. február 23. 09:31:17 magyar idő szerint. [FELTÉTELEZÉS] Ha a HOME verziószáma is lejárati idő, az új érték 2026. december 27. 21:36:27. Ezt a frissítés után az ee_meta.txt alapján ellenőrizzük. A kártyán lévő régi dátumból nem állapítható meg, hogy a LIVE kapcsolat útján milyen adatokat kapott a készülék.
 
-## Következő mérések
+## 2026. december 24. – A hanghiba újra jelentkezett
+
+Az újonnan létrehozott loopback mellett az útmutatás először működött. Több azonos településen belüli célváltás után egy másik városban lévő cél kiválasztásakor elnémult. A kártyát aktív útvonal mellett, a menüből választották le.
+
+| Ellenőrzés | Eredmény |
+| --- | --- |
+| Térkép | Europe 1180.13380 az Europe.pna és a ttgo.bif szerint is |
+| Hang | A mentett hang Special NQi. A data72.vif bájtra egyezik a javított példánnyal. A CHK nem szerepelt ebben a mentésben. |
+| ext3 | Tiszta állapot, az e2fsck -fn kilépési kódja 0 |
+| Europe/mapsettings.cfg | 5068 bájt. A megadott cél címe három helyen azonos formában olvasható. |
+| itn/temporary.iti | Csak a három bájtos UTF-8 BOM szerepel benne aktív navigáció mellett is. |
+
+A VIF-javítás és az új lemezkép együtt sem akadályozta meg a hibát. A naplóban több mentett állapot található, de nincs adat arról, melyiknél némult el a navigáció. A városváltás szerepe nyitott kérdés.
+
+**Következő kontroll** – Azonos célokkal és beviteli móddal ismételjük meg a próbát Marikával, majd Special NQi-val, külön teljes leállás után. Változtassuk a településváltás sorrendjét is. A hangminta és a REPEAT eredményét ugyanabban a hibás állapotban rögzítsük.
+
+**Külön kameramegfigyelés** – A loopback Europe könyvtárában három nulla bájtos `.wh.Safety_Cam_HU_TomTom*` bejegyzés van. A Premium változathoz ilyen jelölést nem találtunk. Ebből a fizikai törlés, az előfizetés állapota és a hanghibával való kapcsolat nem állapítható meg.
+
+## December 22-i eredeti mérési terv
 
 1. **Mentés.** A TomTom menüjéből válaszd le az SD-kártyát. Frissítés előtt készíts teljes mentést a repón kívül, és ellenőrizd, hogy a loopback és a voices mappa is olvasható.
 2. **QuickGPSfix.** Ha a HOME engedi, csak ezt az egy tételt telepítsd. Az ephem mappát előtte hagyd változatlanul. Hiba esetén jegyezd fel a pontos üzenetet és az érintett fájl nevét. A korábbi átnevezés szükségessége még nem igazolt.
