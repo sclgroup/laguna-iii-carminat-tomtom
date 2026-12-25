@@ -36,7 +36,7 @@ A VIF-javítás és az új lemezkép együtt sem akadályozta meg a hibát. A na
 
 Marikával a kipróbált menetben az útmutatás, minden figyelmeztető hang és a célba érkezés felismerése működött. A vezető a gyári magyar bemondásokat nyelvtanilag nehezen érthetőnek találta. Az ismétlések száma és a két próba útvonalának egyezése nincs dokumentálva.
 
-A korábban mentett Special NQi 59 bejegyzése közül a nullától számozott 29. és 30. dekódolásakor nem keletkezett PCM-minta. Marika azonos indexű két bejegyzésében van hangadat. A pozíciók nyelvtani funkciója ismeretlen.
+A korábban mentett Special NQi 59 bejegyzése közül a nullától számozott 29. és 30. dekódolásakor nem keletkezett PCM-minta. Marika azonos indexű két bejegyzésében van hangadat. A gyári hangminták meghallgatása alapján a felhasználó megerősítette a két index jelentését. A 29-es a „fizetőkapu”, a 30-as az „indulás” bemondásnak felel meg.
 
 [FELTÉTELEZÉS] A nulla hosszúságú bejegyzés kezelése közrejátszhat az időszakos elnémulásban. Egy külön próbapéldányban csak a két üres bejegyzést váltottuk rövid néma szakaszokra. A többi 57 bejegyzés bájtra egyezik az eredetivel. Mind az 59 bejegyzés dekódolható számítógépen. A módosított csomag autós próbája még hátravan.
 
@@ -55,6 +55,8 @@ A táblázat az eredeti CHK-fájlokra vonatkozik. A rekordindexek nullától ind
 Ervin 59–61. rekordja bájtra egyezik a saját 0. rekordjával. Ervin és Jane 54. rekordja extra tömörítésű és hallható. A rekordszám eltérése önmagában nem bizonyít hibát.
 
 ### Special NQi – 29, 30 és 58
+
+[FELTÉTELEZÉS] Úticélváltáskor a navigáció megpróbálhatja lejátszani a 30-as („indulás”) rekordot. A meghallgatás alapján a bemondás azonosítható. Azt még nem igazoltuk, hogy a készülék az elnémuláskor ezt a rekordot hívja meg, vagy hogy az üres hangminta okozza a hibát.
 
 A korábbi kétrekordos próba mellett elkészült egy második változat. A 29-es és 30-as üres rekord mellett az 58-as „yards” bemondást is csendre cseréltük a magyar, metrikus használathoz. Angolszász mértékegységekkel így kimaradhat a mértékegység bemondása.
 
