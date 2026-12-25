@@ -6,6 +6,26 @@ A térkép követi az autót, de időnként elmarad a hangos útmutatás és a c
 
 A módosított Special NQi hanggal az első próbán működött a hangos útmutatás és a célba érkezés felismerése. A tartós eredmény és a pontos kiváltó ok még vizsgálat alatt áll.
 
+## Az eredeti közösségi hang
+
+A **Special Női** (a hangválasztóban **Special NQi**) magyar hangcsomagot a TomTom közösség egyik tagja készítette iGO-hangmintákból. A mentett `data72.tlv` a csomagot `community` besorolással és `Special_N_i` azonosítóval jelöli. A leírás szerint az átalakítás célja a természetesebb magyar szórend volt. Az **1.0** a javító verziószáma.
+
+**Hol található az eredeti?** A vizsgált példány korábban a TomTom HOME-on keresztül került a kártyára. A [TomTom hangkatalógusában](https://www.tomtom.com/en_eu/navigation/maps-services/navigation-voices/) nem találtunk ellenőrizhető letöltést ehhez a közösségi változathoz. A saját SD-kártyád vagy egy korábbi HOME-mentés `voices` mappájában keresd a három `data72` fájlt. Az eredeti CHK mérete 625 468 bájt. A javító a fájl tartalmát is ellenőrzi.
+
+## Melyik navigációval használható?
+
+A javító a hangfájlokat dolgozza fel, így más márkájú autó mentésével is használható, ha ugyanazt a támogatott hangcsomagot tartalmazza. **A ZIP sikeres elkészítése önmagában nem igazolja, hogy az adott készülék be tudja tölteni.**
+
+| Márka | Gyári TomTom rendszer | Tapasztalat ezzel a javítással |
+| --- | --- | --- |
+| Renault | Carminat TomTom LIVE | Laguna III-ban az első próba sikerült. A hangutasítás és a célba érkezés felismerése működött. |
+| Renault | Carminat TomTom (LIVE nélküli) | Nincs autós teszt. |
+| Mazda | NB1, NB1 LIVE | Nincs autós teszt. |
+| Fiat | Blue&Me TomTom | Nincs autós teszt. |
+| Lancia | Ypsilon – Blue&Me TomTom LIVE, gyári dokkolós kivitel | Nincs autós teszt. |
+
+A [TomTom gyári rendszerekről szóló útmutatója](https://help.tomtom.com/hc/en-us/articles/7664939544466-Updating-the-map-of-your-in-dash-navigation-device) és a [Lancia Ypsilon rendszerének bemutatója](https://corporate.tomtom.com/static-files/f35e96a0-7e11-4255-9f5e-127117cf6628) a készülékek azonosításában segít. A felsorolt rendszerek eltérő frissítési módokat használhatnak. Az alábbi SD-kártyás visszamásolást csak akkor alkalmazd, ha a saját készülékeden is hozzáférsz a meglévő három fájlhoz a `voices` mappában. Más hangot ne nevezz át `data72`-re.
+
 ## Special NQi 1.0 – offline javító
 
 [Special_NQi.html letöltése](https://github.com/sclgroup/laguna-iii-carminat-tomtom/raw/refs/heads/main/tools/Special_NQi.html) · [Forráskód](tools/Special_NQi.html)
@@ -28,7 +48,7 @@ A támogatott eredeti CHK SHA-256 értéke `d2c3ae47a9530633b687e4240b3718dde6cc
 
 2011-es Laguna III Grandtour Phase 2, M9R820, PK4, NAV1G2, Arkamys RAD13A. A készülék névjegyében az alkalmazás verziója `9.884.1609031.550`, az OS `1574740`, a GPS `1.20`, a Boot `83.9378`. A frissítés előtti térkép Europe `1160.12990`.
 
-A leírás egyetlen konfigurációra vonatkozik. A [FELTÉTELEZÉS] jelölés vizsgálandó magyarázatot jelent. A kiváltó ok és a tartós javítás még ismeretlen.
+Az autós teszteredmény erre a konfigurációra vonatkozik. A [FELTÉTELEZÉS] jelölés vizsgálandó magyarázatot jelent. A kiváltó ok és a tartós javítás még ismeretlen.
 
 ## Hasonló eset bejelentése
 
