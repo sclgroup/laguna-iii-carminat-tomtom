@@ -38,7 +38,7 @@ Marikával a kipróbált menetben az útmutatás, minden figyelmeztető hang és
 
 A korábban mentett Special NQi 59 bejegyzése közül a nullától számozott 29. és 30. dekódolásakor nem keletkezett PCM-minta. Marika azonos indexű két bejegyzésében van hangadat. A gyári hangminták meghallgatása alapján a felhasználó megerősítette a két index jelentését. A 29-es a „fizetőkapu”, a 30-as az „indulás” bemondásnak felel meg.
 
-[FELTÉTELEZÉS] A nulla hosszúságú bejegyzés kezelése közrejátszhat az időszakos elnémulásban. Egy külön próbapéldányban csak a két üres bejegyzést váltottuk rövid néma szakaszokra. A többi 57 bejegyzés bájtra egyezik az eredetivel. Mind az 59 bejegyzés dekódolható számítógépen. A módosított csomag autós próbája még hátravan.
+[FELTÉTELEZÉS] A nulla hosszúságú bejegyzés kezelése közrejátszhat az időszakos elnémulásban. Egy külön próbapéldányban csak a két üres bejegyzést váltottuk rövid néma szakaszokra. A többi 57 bejegyzés bájtra egyezik az eredetivel. Mind az 59 bejegyzés dekódolható számítógépen. A kétrekordos változathoz még nincs külön autós teszteredmény.
 
 ## 2026. december 25. – Öt hang összevetése és a három néma rekord próbája
 
@@ -66,7 +66,9 @@ A korábbi kétrekordos próba mellett elkészült egy második változat. A 29-
 
 A háromrekordos CHK SHA-256 értéke `1a9b25997de265e761aa97d70873423c05a5dcff07dccf2fd80ef8db87fb9cbe`.
 
-**Autós próba még nem történt ezzel a változattal.** Mentsük el a három korábbi fájlt az SD-kártyán kívül, majd csak ezt a három fájlt másoljuk a kártya meglévő `voices` mappájába. A térkép és a loopback maradjon változatlan. Teljes leállás után ellenőrizzük a hangválasztást, majd álló helyzetben ismételjük meg a településváltásokat. Rögzítsük az automatikus utasítások, a REPEAT, a riasztások és a célba érkezés eredményét. A kétrekordos változattal azonos körülmények között összevetve külön vizsgálható az 58-as csere hatása.
+**Első autós próba a háromrekordos változattal.** A vezető beszámolója szerint a hangutasítások működtek, és a navigáció a célba érkezést is rendben felismerte még az adott út végén. Korábban a hibás állapotban ez csak a következő indításkor történt meg. Az időszakos hiba miatt további próbák szükségesek. A három egyidejű módosításból nem derül ki, melyik befolyásolta az eredményt.
+
+**A próba megismétlése.** Mentsük el a három korábbi fájlt az SD-kártyán kívül, majd csak ezt a három fájlt másoljuk a kártya meglévő `voices` mappájába. A térkép és a loopback maradjon változatlan. Teljes leállás után ellenőrizzük a hangválasztást, majd álló helyzetben ismételjük meg a településváltásokat. Rögzítsük az automatikus utasítások, a REPEAT, a riasztások és a célba érkezés eredményét. A kétrekordos változattal azonos körülmények között összevetve külön vizsgálható az 58-as csere hatása.
 
 ## December 22-i eredeti mérési terv
 
