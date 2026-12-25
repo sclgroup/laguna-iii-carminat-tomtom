@@ -32,6 +32,6 @@ A forrásváltás (FM, Bluetooth, CD), telefonhívás és rövid ki- és bekapcs
 | 1714 | Multimédia-interfész | 280380655R | 8700 / 14 | A hálózati áttekintésben zöld |
 | 1917 | Erősítő | 280630003R | 0034 / 04 | Tárolt DTC931113, bal hátsó hangszóró, CO |
 
-A kiolvasott élő adatokban nem találtunk közvetlen jelzést a navigáció hangkapcsolási igényéről. A tárolt hibák kapcsolata a némulással nincs igazolva. Azt sem sikerült eldönteni, hogy ezen a változaton milyen jel kéri a rádió megszakítását. A másik vizsgált autó Mégane III, RAD05 rádióval, így az összehasonlítás korlátozott.
+A kiolvasott élő adatokban nem találtunk közvetlen jelzést a navigáció hangkapcsolási igényéről. A tárolt hibák kapcsolata a némulással nincs igazolva. Azt sem sikerült eldönteni, hogy ezen a változaton milyen jel kéri a rádió megszakítását. A Laguna III Grandtour és a Mégane III Coupé navigációja egyaránt Carminat TomTom LIVE. A rádiók eltérnek, így a hangátvitel összehasonlítása korlátozott. A Lagunában RAD13A, a Mégane-ban RAD05 rádió van.
 
 [FELTÉTELEZÉS] Az útvonalhoz tartozó események feldolgozása akadhat el. Ezt a működő hangpróba mellett elmaradó megérkezés indokolja. A megfigyelés önmagában nem zárja ki a rádió és a navigáció közötti kommunikáció hibáját. A jelenlegi adatok alapján rádió-újraprogramozást nem javaslunk.
