@@ -10,6 +10,8 @@ A módosított Special NQi hanggal az első próbán működött a hangos útmut
 
 A **Special Női** (a hangválasztóban **Special NQi**) magyar hangcsomagot a TomTom közösség egyik tagja készítette iGO-hangmintákból. A mentett `data72.tlv` a csomagot `community` besorolással és `Special_N_i` azonosítóval jelöli. A leírás szerint az átalakítás célja a természetesebb magyar szórend volt. Az **1.0** a javító verziószáma.
 
+A hangot **Andrea** néven is említik. Az [Index TomTom-fórumán](https://forum.index.hu/Article/showArticle?na_order=6000&na_start=1500&na_step=500&t=9184285) 2009. szeptember 6-án ezen a néven azonosították az iGO-ból konvertált magyar hangot. A vizsgált Special NQi csomag használója megerősítette, hogy ugyanarról a hangról van szó. Az Andrea név önmagában nem azonosítja a javítóval kompatibilis fájlverziót.
+
 **Hol található az eredeti?** A vizsgált példány korábban a TomTom HOME-on keresztül került a kártyára. A [TomTom hangkatalógusában](https://www.tomtom.com/en_eu/navigation/maps-services/navigation-voices/) nem találtunk ellenőrizhető letöltést ehhez a közösségi változathoz. A saját SD-kártyád vagy egy korábbi HOME-mentés `voices` mappájában keresd a három `data72` fájlt. Az eredeti CHK mérete 625 468 bájt. A javító a fájl tartalmát is ellenőrzi.
 
 ## Melyik navigációval használható?
