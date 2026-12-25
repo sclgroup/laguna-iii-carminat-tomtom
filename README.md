@@ -1,10 +1,10 @@
 # Renault Laguna III · Carminat TomTom LIVE
 
-**Special NQi 1.0 · Első sikeres autós próba** · 2026. december 25.
+**Special NQi 1.0 · Renault Laguna III és Mégane III Coupé modellekben tesztelve** · 2026. december 25.
 
 A térkép követi az autót, de időnként elmarad a hangos útmutatás és a célba érkezés felismerése. Az egyik hibás menetben a hangminta megszólalt, miközben az útvonal utasításai és a REPEAT némák maradtak. A következő indításkor a készülék közölte a megérkezést.
 
-A módosított Special NQi hanggal az első próbán működött a hangos útmutatás és a célba érkezés felismerése. A tartós eredmény és a pontos kiváltó ok még vizsgálat alatt áll.
+A Laguna III-ban a módosított Special NQi hanggal az első próbán működött a hangos útmutatás és a célba érkezés felismerése. A tartós eredmény és a pontos kiváltó ok még vizsgálat alatt áll.
 
 ## Az eredeti közösségi hang
 
@@ -20,7 +20,8 @@ A javító a hangfájlokat dolgozza fel, így más márkájú autó mentésével
 
 | Márka | Gyári TomTom rendszer | Tapasztalat ezzel a javítással |
 | --- | --- | --- |
-| Renault | Carminat TomTom LIVE | Laguna III-ban az első próba sikerült. A hangutasítás és a célba érkezés felismerése működött. |
+| Renault | Carminat TomTom LIVE | Laguna III Grandtour – a hangutasítás és a célba érkezés felismerése működött. |
+| Renault | Mégane III Coupé gyári TomTom rendszere | Tesztelve. A részletes eredményeket még nem rögzítettük. |
 | Renault | Carminat TomTom (LIVE nélküli) | Nincs autós teszt. |
 | Mazda | NB1, NB1 LIVE | Nincs autós teszt. |
 | Fiat | Blue&Me TomTom | Nincs autós teszt. |
@@ -50,7 +51,7 @@ A támogatott eredeti CHK SHA-256 értéke `d2c3ae47a9530633b687e4240b3718dde6cc
 
 2011-es Laguna III Grandtour Phase 2, M9R820, PK4, NAV1G2, Arkamys RAD13A. A készülék névjegyében az alkalmazás verziója `9.884.1609031.550`, az OS `1574740`, a GPS `1.20`, a Boot `83.9378`. A frissítés előtti térkép Europe `1160.12990`.
 
-Az autós teszteredmény erre a konfigurációra vonatkozik. A [FELTÉTELEZÉS] jelölés vizsgálandó magyarázatot jelent. A kiváltó ok és a tartós javítás még ismeretlen.
+A részletes diagnosztikai adatok a Laguna III-ra vonatkoznak. A [FELTÉTELEZÉS] jelölés vizsgálandó magyarázatot jelent. A kiváltó ok és a tartós javítás még ismeretlen.
 
 ## Hasonló eset bejelentése
 
