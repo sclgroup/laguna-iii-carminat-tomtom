@@ -40,6 +40,32 @@ A korábban mentett Special NQi 59 bejegyzése közül a nullától számozott 2
 
 [FELTÉTELEZÉS] A nulla hosszúságú bejegyzés kezelése közrejátszhat az időszakos elnémulásban. Egy külön próbapéldányban csak a két üres bejegyzést váltottuk rövid néma szakaszokra. A többi 57 bejegyzés bájtra egyezik az eredetivel. Mind az 59 bejegyzés dekódolható számítógépen. A módosított csomag autós próbája még hátravan.
 
+## 2026. december 25. – Öt hang összevetése és a három néma rekord próbája
+
+A táblázat az eredeti CHK-fájlokra vonatkozik. A rekordindexek nullától indulnak. Az üres rekordból az FFmpeg nulla PCM-mintát adott ki. A közel néma kategóriába a legalább egy mintát tartalmazó, 512 alatti abszolút csúcsú felvételeket soroltuk 16 bites előjeles PCM-re dekódolás után. Ez saját mérési küszöb.
+
+| Hang | Fájl | Rekordok száma | Üres indexek | Közel néma indexek | 01 04 fejlécű indexek |
+| --- | --- | ---: | --- | --- | --- |
+| Special NQi | data72.chk | 59 | 29, 30 | – | – |
+| Marika | data51.chk | 59 | – | 0, 11, 58 | 0, 11, 58 |
+| Ervin | data173.chk | 62 | – | 0, 59, 60, 61 | 0, 54, 59, 60, 61 |
+| Tim (UK) | data04.chk | 59 | – | – | – |
+| Jane (UK) | data05.chk | 59 | – | – | 54 |
+
+Ervin 59–61. rekordja bájtra egyezik a saját 0. rekordjával. Ervin és Jane 54. rekordja extra tömörítésű és hallható. A rekordszám eltérése önmagában nem bizonyít hibát.
+
+### Special NQi – 29, 30 és 58
+
+A korábbi kétrekordos próba mellett elkészült egy második változat. A 29-es és 30-as üres rekord mellett az 58-as „yards” bemondást is csendre cseréltük a magyar, metrikus használathoz. Angolszász mértékegységekkel így kimaradhat a mértékegység bemondása.
+
+- `voices/data72.chk` – 59 rekord, 621 348 bájt. A többi 56 rekord az eredetivel bájtra egyezik. Mindhárom cserélt Ogg névleges hossza 100 ms (2205 / 22 050 Hz). Az FFmpeg csővezetéken dekódolva rekordonként 1949 PCM-mintát adott ki, mindegyik értéke nulla.
+- `voices/data72.vif` – a második sorban a javított `data72.chk` hivatkozás szerepel.
+- `voices/data72.tlv` – a december 24-i mentés változatlan metaadatai. Az azonosítókat tartalmazó fájl és a hanganyag nem része a nyilvános repónak.
+
+A háromrekordos CHK SHA-256 értéke `1a9b25997de265e761aa97d70873423c05a5dcff07dccf2fd80ef8db87fb9cbe`.
+
+**Autós próba még nem történt ezzel a változattal.** Mentsük el a három korábbi fájlt az SD-kártyán kívül, majd csak ezt a három fájlt másoljuk a kártya meglévő `voices` mappájába. A térkép és a loopback maradjon változatlan. Teljes leállás után ellenőrizzük a hangválasztást, majd álló helyzetben ismételjük meg a településváltásokat. Rögzítsük az automatikus utasítások, a REPEAT, a riasztások és a célba érkezés eredményét. A kétrekordos változattal azonos körülmények között összevetve külön vizsgálható az 58-as csere hatása.
+
 ## December 22-i eredeti mérési terv
 
 1. **Mentés.** A TomTom menüjéből válaszd le az SD-kártyát. Frissítés előtt készíts teljes mentést a repón kívül, és ellenőrizd, hogy a loopback és a voices mappa is olvasható.
