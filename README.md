@@ -21,7 +21,7 @@ A javító a hangfájlokat dolgozza fel, így más márkájú autó mentésével
 | Márka | Gyári TomTom rendszer | Tapasztalat ezzel a javítással |
 | --- | --- | --- |
 | Renault | Carminat TomTom LIVE | Laguna III Grandtour – a hangutasítás és a célba érkezés felismerése működött. |
-| Renault | Mégane III Coupé gyári TomTom rendszere | Tesztelve. A részletes eredményeket még nem rögzítettük. |
+| Renault | Carminat TomTom LIVE | Mégane III Coupé – tesztelve. A részletes eredményeket még nem rögzítettük. |
 | Renault | Carminat TomTom (LIVE nélküli) | Nincs autós teszt. |
 | Mazda | NB1, NB1 LIVE | Nincs autós teszt. |
 | Fiat | Blue&Me TomTom | Nincs autós teszt. |
