@@ -1,10 +1,12 @@
 # Renault Laguna III · Carminat TomTom LIVE
 
-**Special NQi 1.0 · Renault Laguna III és Mégane III Coupé modellekben tesztelve** · 2026. december 25.
+**Special NQi 1.0 · Sikeres javítás** · 2026. december 27.
 
 A térkép követi az autót, de időnként elmarad a hangos útmutatás és a célba érkezés felismerése. Az egyik hibás menetben a hangminta megszólalt, miközben az útvonal utasításai és a REPEAT némák maradtak. A következő indításkor a készülék közölte a megérkezést.
 
-A Laguna III-ban a módosított Special NQi hanggal az első próbán működött a hangos útmutatás és a célba érkezés felismerése. A tartós eredmény és a pontos kiváltó ok még vizsgálat alatt áll.
+A Laguna III-ban a módosított Special NQi hanggal az első próbán működött a hangos útmutatás és a célba érkezés felismerése. A tulajdonos a további használat után is sikeresnek értékelte a javítást. A változatot Renault Laguna III Grandtour és Mégane III Coupé modellekben teszteltük.
+
+[VALÓSZÍNŰ] A vizsgált Carminat TomTom LIVE a nulla dekódolt hangmintát tartalmazó utasítások kezelésénél akadt el. A javítás a két érintett rekordot rövid, lejátszható csendre cseréli. A [tesztnapló](docs/tesztek.md) részletezi a méréseket és a következtetés korlátait.
 
 ## Az eredeti közösségi hang
 
@@ -51,7 +53,7 @@ A támogatott eredeti CHK SHA-256 értéke `d2c3ae47a9530633b687e4240b3718dde6cc
 
 2011-es Laguna III Grandtour Phase 2, M9R820, PK4, NAV1G2, Arkamys RAD13A. A készülék névjegyében az alkalmazás verziója `9.884.1609031.550`, az OS `1574740`, a GPS `1.20`, a Boot `83.9378`. A frissítés előtti térkép Europe `1160.12990`.
 
-A részletes diagnosztikai adatok a Laguna III-ra vonatkoznak. A [FELTÉTELEZÉS] jelölés vizsgálandó magyarázatot jelent. A kiváltó ok és a tartós javítás még ismeretlen.
+A részletes diagnosztikai adatok a Laguna III-ra vonatkoznak. A [FELTÉTELEZÉS] jelölés vizsgálandó magyarázatot jelent.
 
 ## Hasonló eset bejelentése
 
