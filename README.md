@@ -4,6 +4,8 @@
 
 A térkép követi az autót, de időnként elmarad a hangos útmutatás és a célba érkezés felismerése. Az egyik hibás menetben a hangminta megszólalt, miközben az útvonal utasításai és a REPEAT némák maradtak. A következő indításkor a készülék közölte a megérkezést.
 
+**A problémát a ChatGPT-vel közösen vizsgáltuk ki és oldottuk meg.**
+
 A Laguna III-ban a módosított Special NQi hanggal az első próbán működött a hangos útmutatás és a célba érkezés felismerése. A tulajdonos a további használat után is sikeresnek értékelte a javítást. A változatot Renault Laguna III Grandtour és Mégane III Coupé modellekben teszteltük.
 
 [VALÓSZÍNŰ] A vizsgált Carminat TomTom LIVE a nulla dekódolt hangmintát tartalmazó utasítások kezelésénél akadt el. A javítás a két érintett rekordot rövid, lejátszható csendre cseréli. A [tesztnapló](docs/tesztek.md) részletezi a méréseket és a következtetés korlátait.
