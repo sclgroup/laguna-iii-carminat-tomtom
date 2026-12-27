@@ -74,6 +74,8 @@ A háromrekordos CHK SHA-256 értéke `1a9b25997de265e761aa97d70873423c05a5dcff0
 
 ## 2026. december 27. – Sikeres javítás
 
+A hibát a ChatGPT-vel közösen vizsgáltuk ki és oldottuk meg. Én végeztem az autós próbákat és a CLIP-méréseket. A ChatGPT segítségével összehasonlítottuk az öt hangcsomagot, azonosítottuk a két üres hangmintát, majd elkészítettük az offline javítóeszközt.
+
 A tulajdonos a további használat alapján sikeresnek értékelte a Special NQi 1.0 javítást. A Lagunában a hangos útmutatás és a célba érkezés felismerése ismét működik.
 
 [VALÓSZÍNŰ] A vizsgált Carminat TomTom LIVE hibásan kezelte azokat a hangutasításokat, amelyekből dekódoláskor nulla PCM-minta keletkezett. Az öt vizsgált hangcsomag közül csak az eredeti Special NQi tartalmazott ilyen rekordokat (29 és 30). A javított változatban a csendnek mérhető időtartama van.
