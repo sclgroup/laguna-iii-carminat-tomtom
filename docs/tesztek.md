@@ -66,11 +66,19 @@ A korábbi kétrekordos próba mellett elkészült egy második változat. A 29-
 
 A háromrekordos CHK SHA-256 értéke `1a9b25997de265e761aa97d70873423c05a5dcff07dccf2fd80ef8db87fb9cbe`.
 
-**Renault Laguna III Grandtour – első próba a háromrekordos változattal.** A vezető beszámolója szerint a hangutasítások működtek, és a navigáció a célba érkezést is rendben felismerte még az adott út végén. Korábban a hibás állapotban ez csak a következő indításkor történt meg. Az időszakos hiba miatt további próbák szükségesek. A három egyidejű módosításból nem derül ki, melyik befolyásolta az eredményt.
+**Renault Laguna III Grandtour – első próba a háromrekordos változattal.** A vezető beszámolója szerint a hangutasítások működtek, és a navigáció a célba érkezést is rendben felismerte még az adott út végén. Korábban a hibás állapotban ez csak a következő indításkor történt meg. Az első próba után az időszakos hiba miatt folytatódott a tesztelés. A három egyidejű módosításból nem derül ki, melyik befolyásolta az eredményt.
 
 **Renault Mégane III Coupé.** A Lagunához hasonlóan ebben az autóban is Carminat TomTom LIVE működik. A tulajdonos megerősítette, hogy a háromrekordos Special NQi 1.0 változatot ebben az autóban is kipróbálták. A hangutasításokról és a célba érkezés felismeréséről ehhez az autóhoz még nincs külön mérési adat.
 
 **A próba megismétlése.** Mentsük el a három korábbi fájlt az SD-kártyán kívül, majd csak ezt a három fájlt másoljuk a kártya meglévő `voices` mappájába. A térkép és a loopback maradjon változatlan. Teljes leállás után ellenőrizzük a hangválasztást, majd álló helyzetben ismételjük meg a településváltásokat. Rögzítsük az automatikus utasítások, a REPEAT, a riasztások és a célba érkezés eredményét. A kétrekordos változattal azonos körülmények között összevetve külön vizsgálható az 58-as csere hatása.
+
+## 2026. december 27. – Sikeres javítás
+
+A tulajdonos a további használat alapján sikeresnek értékelte a Special NQi 1.0 javítást. A Lagunában a hangos útmutatás és a célba érkezés felismerése ismét működik.
+
+[VALÓSZÍNŰ] A vizsgált Carminat TomTom LIVE hibásan kezelte azokat a hangutasításokat, amelyekből dekódoláskor nulla PCM-minta keletkezett. Az öt vizsgált hangcsomag közül csak az eredeti Special NQi tartalmazott ilyen rekordokat (29 és 30). A javított változatban a csendnek mérhető időtartama van.
+
+A csere egyszerre három rekordot érintett. A 30-as („indulás”) önálló szerepét és a lejátszás elakadásának belső mechanizmusát nem igazoltuk. Az 58-as („yards”) eredetileg hallható volt, ezt nyelvi okból némítottuk.
 
 ## December 22-i eredeti mérési terv
 
